@@ -1,5 +1,3 @@
-# How to install
-
 #### Upload the files to your site
 
 * As default the folder is named "wsubmitter". You can rename it how you want
